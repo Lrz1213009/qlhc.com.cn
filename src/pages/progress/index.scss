@@ -1,0 +1,365 @@
+.progress-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0 32px;
+}
+
+.progress-heading .page-title {
+  font-size: 43px;
+  letter-spacing: -1px;
+}
+
+.level-medallion {
+  display: flex;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 104px;
+  height: 104px;
+  margin-left: 12px;
+  border: 1px solid #d8b46a;
+  border-radius: 50%;
+  background: #f2e4c5;
+  box-shadow: 0 0 0 7px #f7f4ed, 0 0 0 8px #e5d5b4;
+  transform: rotate(7deg);
+}
+
+.level-number {
+  color: #9a6c2d;
+  font-family: Georgia, serif;
+  font-size: 44px;
+  line-height: 1;
+}
+
+.level-caption {
+  margin-top: 6px;
+  color: #a48552;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.progress-stats {
+  display: flex;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.progress-stat {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: baseline;
+  align-content: center;
+  min-height: 154px;
+  padding: 20px;
+  overflow: hidden;
+  border: 1px solid #e1e2d8;
+  border-radius: 24px;
+  background: #fffef9;
+}
+
+.primary-stat {
+  border-color: #193e35;
+  background: #193e35;
+  color: #fff;
+}
+
+.stat-value {
+  font-family: Georgia, serif;
+  font-size: 45px;
+  line-height: 1;
+}
+
+.stat-unit {
+  margin-left: 5px;
+  color: #92988f;
+  font-size: 19px;
+}
+
+.primary-stat .stat-unit {
+  color: #b0c2b6;
+}
+
+.stat-label {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  color: #8a9188;
+  font-size: 20px;
+}
+
+.primary-stat .stat-label {
+  color: #b0c2b6;
+}
+
+.stat-decoration {
+  position: absolute;
+  top: 4px;
+  right: 14px;
+  color: rgba(246, 199, 120, .2);
+  font-family: Georgia, serif;
+  font-size: 70px;
+}
+
+.weekly-card {
+  margin-top: 24px;
+  padding: 28px 24px;
+}
+
+.weekly-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.weekly-title {
+  display: block;
+  font-family: 'Songti SC', serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.weekly-subtitle {
+  display: block;
+  margin-top: 7px;
+  color: #a1a59b;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+.weekly-total {
+  color: #e86547;
+  font-family: Georgia, serif;
+  font-size: 34px;
+}
+
+.weekly-total-unit {
+  color: #969c92;
+  font-family: 'PingFang SC', sans-serif;
+  font-size: 19px;
+}
+
+.weekly-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 250px;
+  margin-top: 28px;
+  padding: 0 4px;
+  border-bottom: 1px solid #e4e5dc;
+}
+
+.chart-column {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+}
+
+.chart-value-area {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.chart-value {
+  min-height: 28px;
+  margin-bottom: 8px;
+  color: #8d958b;
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+
+.chart-bar {
+  width: 28px;
+  min-height: 8px;
+  border-radius: 14px 14px 0 0;
+  background: #cbd7c9;
+  transition: height .5s ease;
+}
+
+.chart-bar.is-today {
+  background: #e86547;
+}
+
+.chart-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 48px;
+  color: #9a9f96;
+  font-size: 20px;
+}
+
+.chart-day.is-today {
+  color: #e86547;
+  font-weight: 700;
+}
+
+.weekly-note {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  color: #899087;
+  font-size: 19px;
+}
+
+.weekly-note-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: #e86547;
+}
+
+.achievement-caption {
+  display: block;
+  margin-top: 5px;
+  color: #999e94;
+  font-size: 19px;
+}
+
+.achievement-total {
+  color: #e86547;
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+.course-progress-list {
+  padding: 4px 24px;
+}
+
+.progress-course-row {
+  display: flex;
+  align-items: center;
+  padding: 22px 0;
+}
+
+.progress-course-row + .progress-course-row {
+  border-top: 1px solid #ecece4;
+}
+
+.progress-course-level {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 66px;
+  height: 66px;
+  border-radius: 18px;
+  background: #e2e9df;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.progress-course-level.theme-coral { background: #f4e0d5; }
+.progress-course-level.theme-ochre { background: #eee4c9; }
+
+.progress-course-content {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.progress-course-line {
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress-course-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.progress-course-percent {
+  color: #8c9389;
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+.progress-course-track {
+  height: 6px;
+  margin-top: 14px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #e9eae1;
+}
+
+.progress-course-value {
+  height: 100%;
+  border-radius: 3px;
+  background: #e86547;
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 226px;
+  padding: 22px 12px;
+  border: 1px solid #e2e2d9;
+  border-radius: 22px;
+  background: rgba(255, 254, 249, .55);
+  text-align: center;
+  opacity: .6;
+}
+
+.achievement-card.is-unlocked {
+  border-color: #dfd3b8;
+  background: #fffaf0;
+  opacity: 1;
+}
+
+.achievement-seal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78px;
+  height: 78px;
+  border: 1px solid #b6bcb2;
+  border-radius: 50%;
+  color: #9ca39a;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 30px;
+}
+
+.is-unlocked .achievement-seal {
+  border: 2px solid #d4a759;
+  box-shadow: inset 0 0 0 5px #fffaf0, inset 0 0 0 6px #e7c98f;
+  color: #b47c2f;
+  transform: rotate(-7deg);
+}
+
+.achievement-name {
+  display: block;
+  margin-top: 15px;
+  font-family: 'Songti SC', serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.achievement-description {
+  display: block;
+  margin-top: 7px;
+  color: #9a9e95;
+  font-size: 17px;
+  line-height: 1.5;
+}

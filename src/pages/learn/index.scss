@@ -1,0 +1,709 @@
+.lesson-page {
+  min-height: 100vh;
+  padding: 26px 30px 210px;
+  background: #f7f4ed;
+  color: #183b32;
+}
+
+.lesson-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lesson-close,
+.lesson-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  color: #6d7b71;
+  font-family: Georgia, serif;
+  font-size: 44px;
+}
+
+.lesson-back {
+  font-size: 54px;
+}
+
+.lesson-heading {
+  text-align: center;
+}
+
+.lesson-course {
+  display: block;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.lesson-step-name {
+  display: block;
+  margin-top: 5px;
+  color: #93988f;
+  font-size: 19px;
+}
+
+.lesson-progress {
+  display: flex;
+  gap: 10px;
+  margin: 24px 0 46px;
+}
+
+.lesson-progress-part {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: #dedfd6;
+}
+
+.lesson-progress-part.is-active {
+  background: #e86547;
+}
+
+.exercise-kicker {
+  display: block;
+  color: #e86547;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.exercise-question {
+  display: block;
+  margin-top: 12px;
+  font-family: 'Songti SC', 'STSong', serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.word-card {
+  position: relative;
+  min-height: 500px;
+  margin-top: 36px;
+  padding: 30px;
+  overflow: hidden;
+  border-radius: 32px;
+  background: #193e35;
+  box-shadow: 0 22px 44px rgba(25, 62, 53, .17);
+  color: #fffdf6;
+  transition: background .3s ease;
+}
+
+.word-card.is-revealed {
+  background: #234b40;
+}
+
+.word-card-index {
+  color: #a9bbb0;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  letter-spacing: 3px;
+}
+
+.audio-fab {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  border: 1px solid rgba(255, 255, 255, .24);
+  border-radius: 50%;
+}
+
+.audio-waves {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  letter-spacing: -4px;
+}
+
+.word-main {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-top: 82px;
+  color: #f6c778;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 62px;
+  font-style: italic;
+  line-height: 1.25;
+  word-break: break-word;
+}
+
+.word-phonetic {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-top: 14px;
+  color: #b7c9bd;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.word-hint {
+  position: absolute;
+  right: 0;
+  bottom: 42px;
+  left: 0;
+  color: #96aea0;
+  font-size: 21px;
+  text-align: center;
+}
+
+.word-reveal {
+  position: relative;
+  z-index: 1;
+  margin-top: 38px;
+}
+
+.word-meaning {
+  display: block;
+  font-size: 27px;
+  line-height: 1.6;
+}
+
+.word-divider {
+  width: 48px;
+  height: 2px;
+  margin: 24px 0;
+  background: #e86547;
+}
+
+.word-example {
+  display: block;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 25px;
+  line-height: 1.6;
+}
+
+.word-translation {
+  display: block;
+  margin-top: 9px;
+  color: #a9bdb0;
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+.word-watermark {
+  position: absolute;
+  right: -14px;
+  bottom: -64px;
+  color: rgba(255, 255, 255, .035);
+  font-family: Georgia, serif;
+  font-size: 290px;
+  font-style: italic;
+}
+
+.memory-tip {
+  display: flex;
+  align-items: center;
+  margin-top: 24px;
+  color: #858d84;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.memory-tip-mark {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 12px;
+  border: 1px solid #abb2a8;
+  border-radius: 50%;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-style: italic;
+}
+
+.question-card {
+  margin-top: 34px;
+  padding: 30px;
+}
+
+.question-number {
+  color: #a2a69d;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  letter-spacing: 3px;
+}
+
+.grammar-question {
+  display: block;
+  margin-top: 30px;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 35px;
+  line-height: 1.65;
+}
+
+.grammar-hint {
+  display: block;
+  margin-top: 22px;
+  color: #979c92;
+  font-size: 21px;
+}
+
+.option-list {
+  margin-top: 24px;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  min-height: 88px;
+  margin-bottom: 16px;
+  padding: 16px 22px;
+  border: 1px solid #dedfd5;
+  border-radius: 22px;
+  background: rgba(255, 254, 249, .65);
+  transition: all .2s ease;
+}
+
+.option-item.is-selected {
+  border-color: #e86547;
+  background: #fff4eb;
+}
+
+.option-item.is-correct {
+  border-color: #6c9079;
+  background: #eaf1e6;
+}
+
+.option-item.is-wrong {
+  border-color: #d38b78;
+  background: #f7e7df;
+}
+
+.option-letter {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #d9dbd1;
+  border-radius: 50%;
+  color: #889087;
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.option-text {
+  flex: 1;
+  margin-left: 20px;
+  font-family: Georgia, 'PingFang SC', sans-serif;
+  font-size: 27px;
+}
+
+.option-state {
+  width: 36px;
+  color: #e86547;
+  font-size: 30px;
+  text-align: center;
+}
+
+.is-correct .option-state {
+  color: #47735d;
+}
+
+.answer-note {
+  margin-top: 24px;
+  padding: 22px 24px;
+  border-left: 5px solid #d38b78;
+  background: #f4e8df;
+}
+
+.answer-note.is-correct {
+  border-left-color: #60826c;
+  background: #e8eee3;
+}
+
+.answer-note-title {
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.answer-note-text {
+  display: block;
+  margin-top: 10px;
+  color: #6f7b71;
+  font-size: 21px;
+  line-height: 1.7;
+}
+
+.speaking-card {
+  margin-top: 34px;
+  padding: 34px 28px;
+  border-radius: 32px;
+  background: #193e35;
+  color: #fff;
+  text-align: center;
+}
+
+.speaking-label {
+  color: #9cb2a4;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  letter-spacing: 3px;
+}
+
+.speaking-phrase {
+  display: block;
+  margin-top: 34px;
+  color: #f7cc81;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 39px;
+  line-height: 1.55;
+}
+
+.speaking-translation {
+  display: block;
+  margin-top: 14px;
+  color: #a9bcb0;
+  font-size: 22px;
+}
+
+.waveform {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 100px;
+  margin: 22px 0;
+}
+
+.wave-bar {
+  width: 6px;
+  border-radius: 3px;
+  background: #688b79;
+}
+
+.waveform.is-recording .wave-bar {
+  background: #f6c778;
+  animation: wave-pulse .65s ease-in-out infinite alternate;
+}
+
+.waveform.is-recording .wave-bar:nth-child(2n) { animation-delay: .2s; }
+.waveform.is-recording .wave-bar:nth-child(3n) { animation-delay: .35s; }
+
+@keyframes wave-pulse {
+  from { transform: scaleY(.45); }
+  to { transform: scaleY(1.2); }
+}
+
+.listen-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 68px;
+  padding: 0 26px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 34px;
+  color: #fff;
+  font-size: 22px;
+}
+
+.listen-button text:first-child {
+  margin-right: 12px;
+  color: #f6c778;
+  font-size: 18px;
+}
+
+.recording-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.recording-title {
+  font-family: 'Songti SC', serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.recording-subtitle {
+  margin-top: 8px;
+  color: #90968c;
+  font-size: 21px;
+}
+
+.record-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 310px;
+  height: 76px;
+  margin-top: 24px;
+  border-radius: 38px;
+  background: #e86547;
+  color: #fff;
+  font-size: 23px;
+}
+
+.record-button.is-stop {
+  background: #193e35;
+}
+
+.record-dot {
+  width: 16px;
+  height: 16px;
+  margin-right: 12px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.stop-square {
+  width: 16px;
+  height: 16px;
+  margin-right: 12px;
+  background: #fff;
+}
+
+.playback-button,
+.self-check {
+  margin-top: 18px;
+  padding: 14px 20px;
+  color: #e86547;
+  font-size: 21px;
+}
+
+.listening-disc-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px 0 32px;
+}
+
+.listening-disc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  height: 250px;
+  border: 1px solid #c9d0c5;
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px #e9ece3, 0 0 0 23px #d8ded3;
+}
+
+.listening-disc.is-playing {
+  animation: disc-breathe 1.8s ease-in-out infinite;
+}
+
+@keyframes disc-breathe {
+  50% { box-shadow: 0 0 0 34px #e9ece3, 0 0 0 35px #d8ded3; }
+}
+
+.disc-ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: #193e35;
+  box-shadow: inset 0 0 0 22px #244b40, inset 0 0 0 23px #3d5e50;
+}
+
+.disc-symbol {
+  color: #f6c778;
+  font-family: Georgia, serif;
+  font-size: 34px;
+}
+
+.listening-instruction {
+  margin-top: 38px;
+  color: #8d948a;
+  font-size: 21px;
+}
+
+.lesson-footer {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  padding: 18px 30px calc(22px + env(safe-area-inset-bottom));
+  border-top: 1px solid rgba(25, 62, 53, .07);
+  background: #fffef9;
+}
+
+.lesson-encouragement {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  color: #999d94;
+  font-size: 18px;
+}
+
+.xp-label {
+  color: #d39c45;
+  font-family: Georgia, serif;
+}
+
+.lesson-next {
+  height: 88px;
+}
+
+.completion-page {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 40px;
+  overflow: hidden;
+  background: #193e35;
+  color: #fff;
+}
+
+.completion-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  text-align: center;
+}
+
+.completion-page .eyebrow {
+  color: #f6c778;
+}
+
+.completion-seal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 210px;
+  height: 210px;
+  margin: 38px auto 30px;
+  border: 1px solid #f6c778;
+  border-radius: 50%;
+  box-shadow: 0 0 0 10px #193e35, 0 0 0 11px rgba(246, 199, 120, .35);
+  transform: rotate(-6deg);
+}
+
+.completion-seal-mark {
+  color: #f6c778;
+  font-family: Georgia, serif;
+  font-size: 80px;
+}
+
+.completion-seal-caption {
+  color: #b6c5ba;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.completion-title {
+  display: block;
+  font-family: 'Songti SC', serif;
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.completion-subtitle {
+  display: block;
+  margin-top: 14px;
+  color: #a9bcb0;
+  font-size: 22px;
+}
+
+.completion-stats {
+  display: flex;
+  margin-top: 42px;
+  padding: 26px 0;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+  border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+
+.completion-stat {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.completion-stat + .completion-stat {
+  border-left: 1px solid rgba(255, 255, 255, .12);
+}
+
+.completion-stat-value {
+  color: #f6c778;
+  font-family: Georgia, serif;
+  font-size: 42px;
+}
+
+.completion-stat-label {
+  margin-top: 8px;
+  color: #a9bcb0;
+  font-size: 20px;
+}
+
+.completion-unlock {
+  display: flex;
+  align-items: center;
+  margin: 28px 0;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .06);
+  text-align: left;
+}
+
+.unlock-mark {
+  margin-right: 18px;
+  color: #f6c778;
+  font-size: 36px;
+}
+
+.unlock-title {
+  display: block;
+  font-size: 23px;
+}
+
+.unlock-description {
+  display: block;
+  margin-top: 5px;
+  color: #a9bcb0;
+  font-size: 19px;
+}
+
+.completion-home {
+  background: #f6c778;
+  box-shadow: none;
+  color: #193e35;
+}
+
+.completion-again {
+  margin-top: 24px;
+  color: #b8c6bc;
+  font-size: 23px;
+}
+
+.completion-orbit {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, .05);
+  border-radius: 50%;
+}
+
+.orbit-a {
+  top: -200px;
+  right: -180px;
+  width: 520px;
+  height: 520px;
+}
+
+.orbit-b {
+  bottom: -260px;
+  left: -180px;
+  width: 560px;
+  height: 560px;
+}

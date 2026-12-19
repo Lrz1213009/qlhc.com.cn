@@ -1,0 +1,328 @@
+.courses-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0 30px;
+}
+
+.course-language-stamp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 96px;
+  height: 108px;
+  margin-top: 12px;
+  border: 1px solid #d5d9ce;
+  border-radius: 48px 48px 14px 14px;
+  background: #e8ecdf;
+  color: #193e35;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 42px;
+  font-weight: 700;
+  transform: rotate(5deg);
+}
+
+.course-search {
+  display: flex;
+  align-items: center;
+  height: 88px;
+  margin-top: 26px;
+  padding: 0 24px;
+  border: 1px solid #e1e1d8;
+  border-radius: 22px;
+  background: rgba(255, 254, 249, .72);
+}
+
+.search-symbol {
+  color: #7b887e;
+  font-family: Georgia, serif;
+  font-size: 40px;
+  transform: rotate(-15deg);
+}
+
+.search-input {
+  flex: 1;
+  height: 100%;
+  margin-left: 16px;
+  color: #193e35;
+  font-size: 25px;
+}
+
+.search-placeholder {
+  color: #a4a79e;
+}
+
+.search-clear {
+  padding: 12px;
+  color: #999d94;
+  font-size: 34px;
+}
+
+.level-filter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 28px 0;
+}
+
+.level-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 86px;
+  height: 58px;
+  padding: 0 18px;
+  border-radius: 29px;
+  color: #7c857d;
+  font-family: Georgia, 'PingFang SC', sans-serif;
+  font-size: 23px;
+}
+
+.level-item.is-active {
+  background: #193e35;
+  color: #fff;
+}
+
+.path-banner {
+  position: relative;
+  padding: 26px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #e5eadf;
+}
+
+.path-line {
+  display: flex;
+  align-items: center;
+  width: 190px;
+  margin-bottom: 22px;
+}
+
+.path-dot {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #9da99e;
+  border-radius: 50%;
+}
+
+.path-dot.is-done {
+  border-color: #193e35;
+  background: #193e35;
+}
+
+.path-dot.is-current {
+  width: 20px;
+  height: 20px;
+  border: 5px solid #f5c473;
+  background: #e86547;
+}
+
+.path-connector {
+  width: 66px;
+  height: 1px;
+  background: #b9c2b7;
+}
+
+.path-copy {
+  padding-right: 28px;
+}
+
+.path-eyebrow {
+  display: block;
+  color: #7d8b7f;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  letter-spacing: 3px;
+}
+
+.path-title {
+  display: block;
+  margin-top: 8px;
+  font-family: 'Songti SC', serif;
+  font-size: 31px;
+  font-weight: 700;
+}
+
+.path-description {
+  display: block;
+  margin-top: 10px;
+  color: #768078;
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+.path-arrow {
+  position: absolute;
+  top: 32px;
+  right: 28px;
+  color: #e86547;
+  font-size: 34px;
+}
+
+.course-result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 38px 0 20px;
+}
+
+.course-count {
+  color: #999d94;
+  font-size: 21px;
+}
+
+.course-card {
+  position: relative;
+  margin-bottom: 24px;
+  padding: 28px;
+  overflow: hidden;
+}
+
+.course-card-accent {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 7px;
+  background: #315b4c;
+}
+
+.course-coral .course-card-accent { background: #e86547; }
+.course-ochre .course-card-accent { background: #d2a64f; }
+.course-slate .course-card-accent { background: #6a817e; }
+
+.course-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.course-level-badge {
+  display: flex;
+  align-items: baseline;
+}
+
+.course-level {
+  color: #e86547;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.course-level-detail {
+  margin-left: 12px;
+  color: #7e877e;
+  font-size: 21px;
+}
+
+.course-number {
+  color: #b0b2a9;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+
+.course-title {
+  display: block;
+  margin-top: 20px;
+  font-family: 'Songti SC', serif;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.course-subtitle {
+  display: block;
+  margin-top: 7px;
+  color: #5f7166;
+  font-size: 24px;
+}
+
+.course-description {
+  display: block;
+  margin-top: 18px;
+  color: #8a9088;
+  font-size: 22px;
+  line-height: 1.75;
+}
+
+.course-skills {
+  display: flex;
+  margin-top: 20px;
+}
+
+.skill-tag {
+  margin-right: 12px;
+  padding: 8px 15px;
+  border-radius: 8px;
+  background: #f0f0e8;
+  color: #6f7b72;
+  font-size: 19px;
+}
+
+.course-progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 26px;
+  color: #90958d;
+  font-size: 19px;
+}
+
+.course-track {
+  height: 6px;
+  margin-top: 12px;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #ecece3;
+}
+
+.course-progress {
+  height: 100%;
+  border-radius: 3px;
+  background: #e86547;
+}
+
+.course-start {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 78px;
+  margin-top: 24px;
+  padding: 0 22px;
+  border-radius: 18px;
+  background: #193e35;
+  color: #fff;
+  font-size: 25px;
+}
+
+.empty-courses {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 30px;
+}
+
+.empty-mark {
+  color: #c2c6bc;
+  font-family: Georgia, serif;
+  font-size: 100px;
+  font-style: italic;
+}
+
+.empty-title {
+  font-family: 'Songti SC', serif;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.empty-description {
+  margin-top: 12px;
+  color: #969b92;
+  font-size: 23px;
+}
+
+.empty-button {
+  width: 280px;
+  margin-top: 30px;
+}
