@@ -1,0 +1,32 @@
+.language-tabs {
+  display: flex;
+  padding: 6px;
+  border: 1px solid #dedfd6;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, .55);
+}
+
+.language-tab {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  height: 62px;
+  border-radius: 32px;
+  color: #788079;
+  font-size: 25px;
+  transition: all .25s ease;
+}
+
+.language-tab-symbol {
+  margin-right: 9px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.language-tab.is-active {
+  background: #193e35;
+  box-shadow: 0 6px 16px rgba(25, 62, 53, .18);
+  color: #fffdf7;
+}

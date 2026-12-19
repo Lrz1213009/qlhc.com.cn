@@ -1,0 +1,367 @@
+.community-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 10px 0 30px;
+}
+
+.compose-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: #e86547;
+  box-shadow: 0 10px 24px rgba(200, 88, 60, .24);
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 44px;
+}
+
+.community-tabs {
+  display: flex;
+  margin-bottom: 26px;
+  border-bottom: 1px solid #dedfd6;
+}
+
+.community-tab {
+  position: relative;
+  margin-right: 42px;
+  padding: 0 3px 18px;
+  color: #92988e;
+  font-size: 25px;
+}
+
+.community-tab.is-active {
+  color: #193e35;
+  font-weight: 600;
+}
+
+.community-tab.is-active::after {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 4px;
+  border-radius: 2px;
+  background: #e86547;
+  content: '';
+}
+
+.composer {
+  margin-bottom: 24px;
+  padding: 24px;
+}
+
+.composer-head,
+.composer-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.composer-title {
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.composer-count {
+  color: #a0a49b;
+  font-family: Georgia, serif;
+  font-size: 19px;
+}
+
+.composer-input {
+  width: 100%;
+  min-height: 160px;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 16px;
+  background: #f5f3ec;
+  font-size: 24px;
+  line-height: 1.7;
+}
+
+.composer-placeholder {
+  color: #a4a89e;
+}
+
+.composer-footer {
+  margin-top: 20px;
+}
+
+.composer-language {
+  color: #91978d;
+  font-size: 19px;
+}
+
+.publish-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 128px;
+  height: 58px;
+  border-radius: 29px;
+  background: #193e35;
+  color: #fff;
+  font-size: 23px;
+}
+
+.challenge-card {
+  position: relative;
+  margin-bottom: 26px;
+  padding: 28px;
+  overflow: hidden;
+  border-radius: 30px;
+  background: #193e35;
+  color: #fff;
+}
+
+.challenge-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.challenge-kicker {
+  color: #f6c778;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  letter-spacing: 3px;
+}
+
+.challenge-days {
+  padding: 6px 12px;
+  border: 1px solid #5b7969;
+  border-radius: 12px;
+  color: #afc1b5;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.challenge-title {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-top: 20px;
+  font-family: 'Songti SC', serif;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.challenge-description {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 82%;
+  margin-top: 12px;
+  color: #afc1b5;
+  font-size: 21px;
+  line-height: 1.65;
+}
+
+.challenge-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28px;
+}
+
+.participant-stack {
+  display: flex;
+  align-items: center;
+}
+
+.participant-stack text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-right: -10px;
+  border: 3px solid #193e35;
+  border-radius: 50%;
+  background: #e6dfca;
+  color: #193e35;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 20px;
+}
+
+.participant-stack .participant-more {
+  width: 62px;
+  background: #f6c778;
+  font-size: 16px;
+}
+
+.challenge-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 62px;
+  padding: 0 22px;
+  border-radius: 31px;
+  background: #f6c778;
+  color: #193e35;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.challenge-button.is-joined {
+  background: #fff;
+}
+
+.challenge-watermark {
+  position: absolute;
+  right: -10px;
+  bottom: -36px;
+  color: rgba(255, 255, 255, .035);
+  font-family: Georgia, serif;
+  font-size: 190px;
+  font-style: italic;
+}
+
+.post-card {
+  margin-bottom: 20px;
+  padding: 26px;
+}
+
+.post-head {
+  display: flex;
+  align-items: center;
+}
+
+.post-avatar {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #e2e8df;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 28px;
+}
+
+.avatar-japanese { background: #f0dfd6; }
+.avatar-korean { background: #e2e4ef; }
+
+.post-author {
+  flex: 1;
+  margin-left: 18px;
+}
+
+.post-name {
+  display: block;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.post-time {
+  display: block;
+  margin-top: 6px;
+  color: #9ca097;
+  font-family: Georgia, 'PingFang SC', sans-serif;
+  font-size: 18px;
+}
+
+.post-tag {
+  padding: 7px 13px;
+  border-radius: 9px;
+  background: #f0efe7;
+  color: #7e877d;
+  font-size: 18px;
+}
+
+.post-content {
+  display: block;
+  margin-top: 24px;
+  color: #3f5147;
+  font-size: 25px;
+  line-height: 1.85;
+}
+
+.post-footer {
+  display: flex;
+  align-items: center;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #ecece3;
+}
+
+.post-action {
+  display: flex;
+  align-items: center;
+  margin-right: 32px;
+  color: #8b9288;
+  font-size: 20px;
+}
+
+.post-action-symbol {
+  margin-right: 9px;
+  font-family: Georgia, serif;
+  font-size: 32px;
+}
+
+.post-action.is-liked {
+  color: #e86547;
+}
+
+.comment-symbol {
+  margin-right: 9px;
+  font-size: 29px;
+}
+
+.post-language-symbol {
+  margin-left: auto;
+  color: #c2c5bc;
+  font-family: Georgia, 'Songti SC', serif;
+  font-size: 30px;
+}
+
+.empty-feed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 70px 20px;
+  color: #8c9389;
+  font-size: 23px;
+}
+
+.empty-feed-mark {
+  color: #d4d7cd;
+  font-family: Georgia, serif;
+  font-size: 100px;
+  line-height: 1;
+}
+
+.empty-compose {
+  margin-top: 24px;
+  padding: 15px 26px;
+  border: 1px solid #d7dad0;
+  border-radius: 28px;
+  color: #193e35;
+  font-size: 22px;
+}
+
+.community-guideline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 34px;
+  color: #9a9f95;
+  font-size: 19px;
+}
+
+.guideline-mark {
+  margin-right: 10px;
+  color: #d1a659;
+}
